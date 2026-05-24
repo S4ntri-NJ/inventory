@@ -1,0 +1,403 @@
+    
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #e8f3e8 0%, #d4e6d4 100%);
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* ========= SIDEBAR PREMIUM - HIJAU MUDA ========= */
+        .sidebar {
+            width: 280px;
+            background: linear-gradient(180deg, #1a4d2e 0%, #0e3820 100%);
+            backdrop-filter: blur(2px);
+            color: #e8f0e6;
+            padding: 28px 20px;
+            box-shadow: 12px 0 32px rgba(0, 0, 0, 0.08);
+            transition: all 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sidebar h2 {
+            font-family: 'Space Grotesk', monospace;
+            font-size: 28px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            margin-bottom: 40px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 12px 16px;
+            border-radius: 40px;
+            backdrop-filter: blur(4px);
+        }
+
+        .sidebar h2 i {
+            font-size: 28px;
+            color: #a8e6a0;
+        }
+
+        .sidebar a {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            color: #c8e0c0;
+            text-decoration: none;
+            padding: 12px 18px;
+            border-radius: 16px;
+            margin-bottom: 10px;
+            font-weight: 500;
+            transition: all 0.25s ease;
+            font-size: 15px;
+        }
+
+        .sidebar a i {
+            width: 24px;
+            font-size: 1.25rem;
+        }
+
+        .sidebar a:hover {
+            background: #2d7246;
+            color: white;
+            transform: translateX(4px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .sidebar a:active {
+            transform: translateX(2px);
+        }
+
+        /* ========= CONTENT AREA ========= */
+        .content {
+            flex: 1;
+            padding: 28px 36px;
+            overflow-x: auto;
+        }
+
+        /* header with greeting */
+        .header-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 32px;
+            background: white;
+            padding: 20px 28px;
+            border-radius: 32px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.02), 0 2px 4px rgba(0, 0, 0, 0.02);
+            border: 1px solid rgba(100, 150, 100, 0.1);
+        }
+
+        .header {
+            font-size: 28px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1a5c38, #2d8a52);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.3px;
+        }
+
+        .badge-date {
+            background: #eef5ea;
+            padding: 8px 18px;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #2a6e3a;
+        }
+
+        /* CARDS MODERN - HIJAU */
+        .cards {
+            display: flex;
+            gap: 24px;
+            margin-bottom: 44px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 22px 20px;
+            border-radius: 28px;
+            box-shadow: 0 12px 28px -8px rgba(40, 80, 40, 0.08);
+            flex: 1;
+            min-width: 160px;
+            transition: all 0.25s ease;
+            border: 1px solid rgba(80, 140, 80, 0.12);
+            backdrop-filter: blur(2px);
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 30px -12px rgba(50, 100, 40, 0.2);
+            border-color: #b8dfb0;
+        }
+
+        .card h4 {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+            color: #4a7c5c;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .card h4 i {
+            font-size: 18px;
+            color: #3a9b5e;
+        }
+
+        .card h2 {
+            font-size: 44px;
+            font-weight: 800;
+            margin: 8px 0 4px;
+            background: linear-gradient(145deg, #1d5a38, #0e4527);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        /* table modern styling */
+        .section-title {
+            font-size: 22px;
+            font-weight: 700;
+            margin: 36px 0 18px 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-left: 5px solid #3a9b5e;
+            padding-left: 18px;
+            color: #1a4d2e;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            border-radius: 24px;
+            background: white;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.02);
+            margin-bottom: 24px;
+            border: 1px solid #e2f0de;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            font-size: 14px;
+        }
+
+        th {
+            background: #f4faf2;
+            padding: 16px 18px;
+            font-weight: 600;
+            color: #2a7042;
+            border-bottom: 1px solid #d8e8d4;
+            font-size: 0.85rem;
+            letter-spacing: 0.3px;
+        }
+
+        td {
+            padding: 14px 18px;
+            border-bottom: 1px solid #eef5ea;
+            color: #2c4a34;
+            font-weight: 500;
+        }
+
+        tr:hover td {
+            background-color: #f9fff7;
+        }
+
+        .empty-row td {
+            text-align: center;
+            padding: 32px;
+            color: #8aaa80;
+            font-style: italic;
+        }
+
+        /* FORM CARD ELEGANT */
+        .form-box {
+            margin-top: 48px;
+            background: white;
+            padding: 28px 32px;
+            border-radius: 32px;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.08);
+            border: 1px solid #e2f0de;
+            transition: all 0.2s;
+        }
+
+        .form-box h3 {
+            font-size: 24px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #1a5c38;
+            margin-bottom: 24px;
+        }
+
+        .form-box h3 i {
+            color: #3a9b5e;
+        }
+
+        .form-group-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            align-items: flex-end;
+        }
+
+        .input-group {
+            flex: 1;
+            min-width: 150px;
+        }
+
+        .input-group label {
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #5a8a68;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 12px 16px;
+            font-family: 'Inter', sans-serif;
+            border-radius: 20px;
+            border: 1.5px solid #d4e8ce;
+            background: #ffffff;
+            transition: all 0.2s;
+            font-size: 14px;
+            font-weight: 500;
+            outline: none;
+        }
+
+        input:focus,
+        select:focus {
+            border-color: #4cae6c;
+            box-shadow: 0 0 0 3px rgba(76, 174, 108, 0.2);
+        }
+
+        button {
+            background: linear-gradient(105deg, #2d8a52, #1a5c38);
+            color: white;
+            padding: 12px 28px;
+            border: none;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 15px;
+            cursor: pointer;
+            transition: all 0.25s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 22px;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        button:hover {
+            background: linear-gradient(105deg, #3aa862, #1f6e40);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 18px -8px rgba(50, 120, 50, 0.3);
+        }
+
+        button i {
+            font-size: 16px;
+        }
+
+        /* responsif */
+        @media (max-width: 850px) {
+            .sidebar {
+                width: 90px;
+                padding: 20px 12px;
+            }
+
+            .sidebar h2 span {
+                display: none;
+            }
+
+            .sidebar h2 i {
+                margin: 0 auto;
+            }
+
+            .sidebar a span {
+                display: none;
+            }
+
+            .sidebar a i {
+                margin: 0 auto;
+                font-size: 1.5rem;
+            }
+
+            .sidebar a {
+                justify-content: center;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            .header {
+                font-size: 22px;
+            }
+        }
+
+        @media (max-width: 650px) {
+            .form-group-flex {
+                flex-direction: column;
+            }
+
+            button {
+                width: 100%;
+                justify-content: center;
+                margin-top: 12px;
+            }
+
+            .cards {
+                flex-direction: column;
+            }
+        }
+
+        /* badge icon subtle */
+        .badge-icon {
+            background: #e8f3e6;
+            width: 38px;
+            height: 38px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 40px;
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        footer-note {
+            display: block;
+            text-align: center;
+            margin-top: 30px;
+            font-size: 12px;
+            color: #7aa873;
+        }
+
+        .badge {
+            background: #e8f3e6 !important;
+            color: #2a6e3a;
+        }
